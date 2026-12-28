@@ -20,7 +20,7 @@ jobs:
   analyze:
     # Private-repository Code Security is not enabled; run automatically on publication.
     if: github.event.repository.private == false
-    runs-on: ubuntu-latest
+    runs-on: checklane-2vcpu
     timeout-minutes: 20
     permissions:
       contents: read
